@@ -1,7 +1,7 @@
 namespace frontend_indexeddb;
 
 import std;
-import .internal.core;
+import .internal.frontend_indexeddb_core;
 
 struct IdbHandle {
     version: i64 = 1,
@@ -23,7 +23,7 @@ fn indexeddb_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn open_store(db: IdbHandle&, req_ver: i64, tx_mode: i64) -> OpenResult {
-    if req_ver <= 0 || db.version <= 0 || !core::valid_tx_mode(tx_mode) {
+    if req_ver <= 0 || db.version <= 0 || !frontend_indexeddb_core::valid_tx_mode(tx_mode) {
         return OpenResult { ok: false, rc: 1, .. };
     }
     if req_ver < db.version {
