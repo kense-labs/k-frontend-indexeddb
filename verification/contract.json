@@ -1,0 +1,8 @@
+{
+  "scope": "IndexedDB 对象仓库事务打开器，按数据库版本号与读写模式验证升级需求并拒绝版本回退。",
+  "domain": "现有库版本、请求版本与事务读写模式共 48 组对象仓库验证。",
+  "mutant": [
+    "    if req_ver < db.version {",
+    "    if req_ver < 0 {"
+  ]
+}
