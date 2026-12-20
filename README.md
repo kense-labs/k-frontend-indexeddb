@@ -1,6 +1,6 @@
 # k-frontend-indexeddb
 
-K1345 · 浏览器结构存储 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1345 · 浏览器结构存储 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 IndexedDB 对象仓库事务打开器，按数据库版本号与读写模式验证升级需求并拒绝版本回退。
 
@@ -11,7 +11,7 @@ IndexedDB 对象仓库事务打开器，按数据库版本号与读写模式验�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import frontend_indexeddb;`：
 
 ```sh
-k add kense-labs/k-frontend-indexeddb --version "^0.1.0"
+k add kense-labs/k-frontend-indexeddb --version "^0.1.1"
 k lock
 k audit
 ```
