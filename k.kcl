@@ -1,6 +1,6 @@
 package {
     name = "frontend_indexeddb"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1345 K 浏览器结构存储 (用户界面 / 浏览器应用)"
