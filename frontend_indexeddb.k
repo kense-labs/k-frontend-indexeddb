@@ -15,14 +15,14 @@ struct OpenResult {
     version:       i64  = 0,
 }
 
-fn indexeddb_diagnostic(rc: i64) -> const u8[:] {
+inline fn indexeddb_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_db_version_or_mode"; }
     if rc == 2 { return "version_error_downgrade"; }
     return "unknown_error";
 }
 
-fn open_store(db: IdbHandle&, req_ver: i64, tx_mode: i64) -> OpenResult {
+inline fn open_store(db: IdbHandle&, req_ver: i64, tx_mode: i64) -> OpenResult {
     if req_ver <= 0 || db.version <= 0 || !frontend_indexeddb_core::valid_tx_mode(tx_mode) {
         return OpenResult { ok: false, rc: 1, .. };
     }
